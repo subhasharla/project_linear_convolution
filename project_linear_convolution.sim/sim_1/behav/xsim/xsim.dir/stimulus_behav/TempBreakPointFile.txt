@@ -1,5 +1,0 @@
-Breakpoint File Version 1.0
-14,true,"C:/Users/lenovo/project_linear_convolution/stimulus.v"
-23,true,"C:/Users/lenovo/project_linear_convolution/stimulus.v"
-24,true,"C:/Users/lenovo/project_linear_convolution/stimulus.v"
-27,true,"C:/Users/lenovo/project_linear_convolution/stimulus.v"
